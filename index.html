@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_0b7e29a50239d45057a4e834fc3c8cd4 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_0b7e29a50239d45057a4e834fc3c8cd4" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_0b7e29a50239d45057a4e834fc3c8cd4 = L.map(
+                "map_0b7e29a50239d45057a4e834fc3c8cd4",
+                {
+                    center: [34.07035787388079, -118.44386170950965],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "maxBounds": [
+[
+34,
+-119,
+],
+[
+35,
+-117,
+],
+],
+  "zoom": 13,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_d58c66af372ac98b1a0529e3ec919f28 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_d58c66af372ac98b1a0529e3ec919f28.addTo(map_0b7e29a50239d45057a4e834fc3c8cd4);
+        
+    
+            var marker_17c860d545480d6ebce595e5cd8e4fa7 = L.marker(
+                [34.07035787388079, -118.44386170950965],
+                {
+  "radius": 10,
+  "fillColor": "blue",
+  "fillOpacity": 0.5,
+  "stroke": false,
+}
+            ).addTo(map_0b7e29a50239d45057a4e834fc3c8cd4);
+        
+    
+            marker_17c860d545480d6ebce595e5cd8e4fa7.bindTooltip(
+                `<div>
+                     UCLA
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_8d2490d26469dfec9ee8bb0af3ee9919 = L.marker(
+                [34.085909521756506, -118.32005294025514],
+                {
+  "radius": 10,
+  "fillColor": "blue",
+  "fillOpacity": 0.5,
+  "stroke": false,
+}
+            ).addTo(map_0b7e29a50239d45057a4e834fc3c8cd4);
+        
+    
+            marker_8d2490d26469dfec9ee8bb0af3ee9919.bindTooltip(
+                `<div>
+                     Paramount Pictures
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_791f4a8cd55904b9172a2091fff7171c = L.marker(
+                [34.01803314574694, -118.4007979079423],
+                {
+  "radius": 10,
+  "fillColor": "blue",
+  "fillOpacity": 0.5,
+  "stroke": false,
+}
+            ).addTo(map_0b7e29a50239d45057a4e834fc3c8cd4);
+        
+    
+            marker_791f4a8cd55904b9172a2091fff7171c.bindTooltip(
+                `<div>
+                     Sony Picture Studios
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_d816e63a0546b0249780567a76fc26a5 = L.marker(
+                [34.149547018026546, -118.33735576191344],
+                {
+  "radius": 10,
+  "fillColor": "blue",
+  "fillOpacity": 0.5,
+  "stroke": false,
+}
+            ).addTo(map_0b7e29a50239d45057a4e834fc3c8cd4);
+        
+    
+            marker_d816e63a0546b0249780567a76fc26a5.bindTooltip(
+                `<div>
+                     Warner Bros. Studios
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_23600d8548c6c32c7dc98c1288480314 = L.marker(
+                [34.13721383927605, -118.35293249771748],
+                {
+  "radius": 10,
+  "fillColor": "blue",
+  "fillOpacity": 0.5,
+  "stroke": false,
+}
+            ).addTo(map_0b7e29a50239d45057a4e834fc3c8cd4);
+        
+    
+            marker_23600d8548c6c32c7dc98c1288480314.bindTooltip(
+                `<div>
+                     Universal Studios
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_4933da1dd9ac9180a251c085d5e62678 = L.marker(
+                [34.1563801250819, -118.32484567725639],
+                {
+  "radius": 10,
+  "fillColor": "blue",
+  "fillOpacity": 0.5,
+  "stroke": false,
+}
+            ).addTo(map_0b7e29a50239d45057a4e834fc3c8cd4);
+        
+    
+            marker_4933da1dd9ac9180a251c085d5e62678.bindTooltip(
+                `<div>
+                     Walt Disney Studios
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_a100cb18c092c35c8a4c6c1d3b2d2963 = L.marker(
+                [34.05146845063956, -118.4093708447203],
+                {
+  "radius": 10,
+  "fillColor": "blue",
+  "fillOpacity": 0.5,
+  "stroke": false,
+}
+            ).addTo(map_0b7e29a50239d45057a4e834fc3c8cd4);
+        
+    
+            marker_a100cb18c092c35c8a4c6c1d3b2d2963.bindTooltip(
+                `<div>
+                     Fox Studios
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            tile_layer_d58c66af372ac98b1a0529e3ec919f28.addTo(map_0b7e29a50239d45057a4e834fc3c8cd4);
+        
+</script>
+</html>
